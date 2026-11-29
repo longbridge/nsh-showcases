@@ -2,7 +2,7 @@
   "id": "pipi",
   "name": "pipi",
   "author": "blueberrycongee",
-  "description": "A native desktop control surface for coding agents. Drives Pi, Claude Code, Codex, Devin, Cursor, OpenCode, Gemini CLI, Copilot and any ACP-compatible agent in one window — preserving your sign-ins, API keys and session history, with parallel sessions and multi-agent delegation.",
+  "description": "A native desktop control surface for coding agents. Drives Pi, Claude Code, Codex, Cursor, Gemini CLI and 13 more, or any ACP agent, in one window with your sign-ins, keys and history. Run sessions in parallel and let Pip, a personal agent, delegate work across them.",
   "category": "dev",
   "platforms": [
     "macOS",
@@ -14,6 +14,7 @@
   "publishedAt": "2026-11-15T00:00:00+08:00",
   "previews": [
     "preview0.png",
+    "preview4.png",
     "preview1.png",
     "preview2.png",
     "preview3.png"

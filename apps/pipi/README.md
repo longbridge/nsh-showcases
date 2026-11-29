@@ -6,6 +6,12 @@ pipi is a cross-platform native desktop app built with Native Shell that gathers
 
 ![A completed debugging session in pipi, with recent sessions across multiple coding agents in the sidebar](preview0.png)
 
+## Pip, your personal agent
+
+Pip sits pinned at the top of the sidebar and runs on whichever agent, model and reasoning level you choose. Conversations use iMessage-style bubbles that group each answer together; when Pip improves an answer it edits it in place and keeps every version. For bigger jobs, Pip hands subtasks to other agents installed on your machine and tracks them as live session cards, one click away from the full session.
+
+![A Pip conversation with an edited reply, an inline chart and two delegated sessions](preview4.png)
+
 ## Every coding agent in one window
 
 pipi automatically discovers the coding agents installed on your computer and bridges each engine's native protocol into one consistent interface. Built-in support covers 18 coding agents — Pi, Claude Code, Codex, Devin, Cursor, OpenCode, Gemini CLI, GitHub Copilot, Kimi CLI, Qwen Code, DeepSeek Harness, Grok, Goose, Antigravity, Hermes, Kiro, Factory Droid and Amp — plus any custom ACP-compatible agent. Each session runs on your own install, keeping every engine's models, reasoning levels, tool approvals and slash commands intact.
