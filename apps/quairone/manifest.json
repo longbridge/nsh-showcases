@@ -1,0 +1,19 @@
+{
+  "id": "quairone",
+  "name": "QuairOne",
+  "author": "QuairOne",
+  "description": "A well-crafted, local-first desktop office suite built in Rust and Native Shell. Starting with QuairMatrix: native spreadsheet speed, deep workspace customization, zone-level .qof encryption, and privacy-masked AI.",
+  "category": "work",
+  "platforms": ["Windows"],
+  "website": "https://quair.one",
+  "source": null,
+  "building": true,
+  "publishedAt": "2026-11-29T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
