@@ -1,0 +1,22 @@
+{
+  "id": "omamail",
+  "name": "Omamail",
+  "author": "huacnlee",
+  "description": "A native email and calendar app with multiple accounts and keyboard navigation: Gmail, Outlook, Microsoft 365, HEY, JMAP and IMAP in one window, with native notifications, credentials in the system keyring and AI help in Omarchy.",
+  "category": "work",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "website": "https://huacnlee.github.io/omamail/",
+  "source": "https://github.com/huacnlee/omamail",
+  "publishedAt": "2026-11-29T08:45:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
