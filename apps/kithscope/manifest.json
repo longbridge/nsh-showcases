@@ -1,0 +1,20 @@
+{
+  "id": "kithscope",
+  "name": "Kithscope",
+  "author": "zchen654",
+  "description": "A native Kubernetes desktop client. Find an unhealthy workload, follow its Pod logs and review the server dry-run diff before applying a change.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/zchen654/kithscope",
+  "publishedAt": "2026-11-29T07:14:29+00:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
