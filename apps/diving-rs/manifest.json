@@ -1,0 +1,23 @@
+{
+  "id": "diving-rs",
+  "name": "Diving",
+  "author": "vicanso",
+  "description": "Explore every layer of a container image: find wasted space, leaked secrets and runtime mismatches, browse layer file trees and treemaps, and diff two images. Pulls from registries or local Docker, Podman and OCI files without a Docker daemon.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://diving.vicanso.dev/",
+  "source": "https://github.com/vicanso/diving-rs",
+  "publishedAt": "2026-11-29T15:21:16Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png",
+    "preview5.png"
+  ]
+}
