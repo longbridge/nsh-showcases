@@ -1,0 +1,20 @@
+{
+  "id": "haiku",
+  "name": "Haiku",
+  "author": "zsakvo",
+  "description": "A native multi-source desktop music player built with Native Shell (NSH) in TypeScript and Rust, featuring a Symphonia streaming engine, synced word-by-word lyrics, Material You dynamic artwork palettes, CRDT playlists, and an isolated QuickJS plugin runtime.",
+  "category": "media",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/zsakvo/haiku",
+  "publishedAt": "2026-11-30T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
