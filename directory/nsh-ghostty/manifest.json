@@ -1,0 +1,18 @@
+{
+  "id": "nsh-ghostty",
+  "name": "nsh-ghostty",
+  "author": "richerfu",
+  "description": "An nshm: install with nsh add github:richerfu/nsh-ghostty. Ghostty's libghostty-vt terminal engine for Native Shell in Rust and TSX: wgpu GPU and Canvas rendering, ligatures, Color Emoji, Kitty graphics, OSC 133, a drop-in nsh/base provider, and HarmonyOS support.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/richerfu/nsh-ghostty",
+  "website": null,
+  "publishedAt": "2026-11-30T00:00:00Z"
+}
