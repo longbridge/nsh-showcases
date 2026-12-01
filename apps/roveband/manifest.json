@@ -1,0 +1,19 @@
+{
+  "id": "roveband",
+  "name": "Roveband",
+  "author": "Cooooooker",
+  "description": "A world radio receiver built with Native Shell (NSH): spin a sunlit, GPU-shaded globe to tune live stations from six continents, with a live spectrum, background audio, lock-screen controls, favorites, history and signed over-the-air updates.",
+  "category": "media",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS"
+  ],
+  "website": null,
+  "source": "https://github.com/Cooooooker/roveband",
+  "publishedAt": "2026-12-01T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
