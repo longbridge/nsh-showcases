@@ -26,6 +26,25 @@ export async function refreshStars(apps, { request = fetch, now = new Date().toI
   return apps;
 }
 
+// Featured apps are listed by GitHub Stars, highest first. Ties and unknown
+// counts keep their current relative order.
+export function sortFeatured(featured: string[], stars: Map<string, number | null | undefined>) {
+  const count = id => (Number.isInteger(stars.get(id)) ? stars.get(id) : -1);
+  return featured.map((id, index) => ({ id, index })).sort((a, b) => count(b.id) - count(a.id) || a.index - b.index).map(entry => entry.id);
+}
+
+async function sortFeaturedFile(root: string, apps) {
+  const path = join(root, 'featured.json');
+  let text;
+  try { text = await readFile(path, 'utf8'); }
+  catch (error) { if (error.code === 'ENOENT') return false; throw error; }
+  const featured = JSON.parse(text);
+  const sorted = sortFeatured(featured, new Map(apps.map(app => [app.id, app.stars])));
+  if (sorted.every((id, index) => id === featured[index])) return false;
+  await writeFile(path, `${JSON.stringify(sorted)}\n`);
+  return true;
+}
+
 export async function updateCatalogStars(root: string, options = {}) {
   const paths = [];
   for (const folder of ['apps', 'directory']) {
@@ -44,10 +63,12 @@ export async function updateCatalogStars(root: string, options = {}) {
     await writeFile(paths[index], `${JSON.stringify(apps[index], null, 2)}\n`);
     updated++;
   }
+  const appsOnly = apps.filter((_, index) => paths[index].startsWith(`${join(root, 'apps')}/`));
+  if (await sortFeaturedFile(root, appsOnly)) updated++;
   return updated;
 }
 
 if (import.meta.main) {
   const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-  console.log(`Updated GitHub Stars in ${await updateCatalogStars(root)} manifests`);
+  console.log(`Updated GitHub Stars and Featured order in ${await updateCatalogStars(root)} files`);
 }

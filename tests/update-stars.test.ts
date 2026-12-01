@@ -3,7 +3,7 @@ import test from 'node:test';
 import { mkdtemp, mkdir, readFile, writeFile, stat, utimes, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { refreshStars, updateCatalogStars } from '../scripts/update-stars.ts';
+import { refreshStars, sortFeatured, updateCatalogStars } from '../scripts/update-stars.ts';
 
 test('fetches GitHub counts including zero and timestamps successful updates', async () => {
   const apps = [{ id: 'one', source: 'https://github.com/owner/project', stars: 20 }];
@@ -86,4 +86,32 @@ test('refreshes directory entries next to apps', async t => {
   const options = { now: '2026-11-09T00:00:00Z', warn: () => {}, request: async () => ({ ok: true, json: async () => ({ stargazers_count: 12 }) }) };
   assert.equal(await updateCatalogStars(root, options), 1);
   assert.equal(JSON.parse(await readFile(path, 'utf8')).stars, 12);
+});
+
+test('sorts Featured apps by stars, keeping ties and unknown counts in place', () => {
+  const stars = new Map([['a', 5], ['b', 50], ['c', 5], ['d', null], ['e', 0]]);
+  assert.deepEqual(sortFeatured(['a', 'd', 'b', 'c', 'e'], stars), ['b', 'a', 'c', 'e', 'd']);
+});
+
+test('reorders featured.json after refreshing stars and leaves a sorted file untouched', async t => {
+  const root = await mkdtemp(join(tmpdir(), 'stars-featured-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const counts = { low: 3, high: 30, mid: 10 };
+  for (const id of Object.keys(counts)) {
+    await mkdir(join(root, 'apps', id), { recursive: true });
+    await writeFile(join(root, 'apps', id, 'manifest.json'), JSON.stringify({ id, source: `https://github.com/owner/${id}`, stars: 1 }));
+  }
+  // A directory entry sharing an app ID must not influence the app order.
+  await mkdir(join(root, 'directory', 'low'), { recursive: true });
+  await writeFile(join(root, 'directory', 'low', 'manifest.json'), JSON.stringify({ id: 'low', source: 'https://github.com/owner/big', stars: 1 }));
+  const featuredPath = join(root, 'featured.json');
+  await writeFile(featuredPath, JSON.stringify(['low', 'high', 'mid']));
+  const options = { now: '2026-12-01T00:00:00Z', warn: () => {}, request: async url => ({
+    ok: true, json: async () => ({ stargazers_count: counts[url.split('/').pop()] ?? 999 }),
+  }) };
+  assert.equal(await updateCatalogStars(root, options), 5);
+  assert.equal(await readFile(featuredPath, 'utf8'), '["high","mid","low"]\n');
+  const mtime = (await stat(featuredPath)).mtimeMs;
+  assert.equal(await updateCatalogStars(root, options), 0);
+  assert.equal((await stat(featuredPath)).mtimeMs, mtime);
 });

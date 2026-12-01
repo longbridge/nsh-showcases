@@ -63,9 +63,9 @@ apps/
 | `previews` | Nonempty list of local image filenames in display order, such as `preview0.png`. The first is the cover. Only PNG images are allowed. |
 | `stars`, `starsUpdatedAt` | Automation-owned cached GitHub Stars and the time the count was first recorded or last changed. Do not edit manually. |
 
-Featured apps appear first, following maintainer-managed `featured.json`. Other apps form a separate group with newest-first and GitHub Stars sorting. Search includes names, authors, descriptions and platforms.
+Featured apps appear first, in `featured.json` order. Other apps form a separate group with newest-first and GitHub Stars sorting. Search includes names, authors, descriptions and platforms.
 
-The root `featured.json` is an ordered array of app IDs, for example `["nsh-gallery"]`. It is the single source for Featured membership and order. IDs must be unique and refer to existing apps; an empty array is allowed. Do not add a `featured` field to `manifest.json`.
+The root `featured.json` is an ordered array of app IDs, for example `["nsh-gallery"]`. Maintainers choose its members; it is the single source for Featured membership. Automation keeps it sorted by GitHub Stars, highest first, each time it refreshes stars; ties and apps without a count keep their relative order. IDs must be unique and refer to existing apps; an empty array is allowed. Do not add a `featured` field to `manifest.json`.
 
 ## Optional product README
 
@@ -113,7 +113,7 @@ The Directory lists entries by GitHub Stars. Maintainers can pin entries to the 
 
 ## Automated updates and publication
 
-On merges to `main`, the workflow validates the catalog, refreshes GitHub Stars for apps and directory entries, commits updated manifests, and dispatches `website.yml` in `longbridge/nsh`. The same refresh runs every **Monday at 00:00 UTC (08:00 Singapore time)**, and can be run manually.
+On merges to `main`, the workflow validates the catalog, refreshes GitHub Stars for apps and directory entries, re-sorts `featured.json` by stars, commits the updated files, and dispatches `website.yml` in `longbridge/nsh`. The same refresh runs every **Monday at 00:00 UTC (08:00 Singapore time)**, and can be run manually.
 
 The Website workflow checks out the latest Showcase `main`, validates it with this repository's own scripts, reads the manifests, cached stars and optional READMEs, then publishes nsh.dev. The site serves each app's screenshots and README media from its own build, so App Stories publishes the reviewed files exactly as merged. There is no manual metadata copy into the NSH repository.
 
