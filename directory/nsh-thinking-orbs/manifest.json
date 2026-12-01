@@ -1,0 +1,11 @@
+{
+  "id": "nsh-thinking-orbs",
+  "name": "nsh-thinking-orbs",
+  "author": "brookqin",
+  "description": "Native Shell UI components for Rust and TSX: nine animated thinking orbs, a pixel-dither voice glow, and a voice-reactive ring. Selected effects use WGSL shaders with a Rust Canvas fallback.",
+  "category": "component",
+  "platforms": ["macOS"],
+  "source": "https://github.com/brookqin/nsh-thinking-orbs",
+  "website": null,
+  "publishedAt": "2026-12-01T00:00:00Z"
+}
