@@ -1,0 +1,17 @@
+{
+  "id": "owlcommander",
+  "name": "OwlCommander",
+  "author": "villatothesea",
+  "description": "A native Windows file manager built with Native Shell and a Rust system bridge. Dual-pane workspaces, parallel filename and content search, Explorer Recycle Bin and shell context menus, Markdown and image Quick Look, ZIP virtual browsing, SFTP, and customizable themes.",
+  "category": "utility",
+  "platforms": [
+    "Windows"
+  ],
+  "website": "https://owlcommander.pages.dev",
+  "source": "https://github.com/villatothesea/OwlCommander",
+  "publishedAt": "2026-12-03T18:40:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
