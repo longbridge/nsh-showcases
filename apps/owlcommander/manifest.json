@@ -1,0 +1,17 @@
+{
+  "id": "owlcommander",
+  "name": "OwlCommander",
+  "author": "villatothesea",
+  "description": "A keyboard-first file manager for Windows built with Native Shell (NSH): workspace tabs, up to six panes, fast drive-wide name and content search, Markdown and code previews, Explorer context menus, and ZIP archives and SFTP servers browsed as folders.",
+  "category": "utility",
+  "platforms": [
+    "Windows"
+  ],
+  "website": "https://owlcommander.pages.dev/",
+  "source": "https://github.com/villatothesea/OwlCommander",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
