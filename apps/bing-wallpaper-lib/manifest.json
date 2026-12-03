@@ -1,0 +1,12 @@
+{
+  "id": "bing-wallpaper-lib",
+  "name": "Bing Daily Wallpaper Library",
+  "author": "pandaligx",
+  "description": "Revisit Bing’s daily photographs by date, save favorites and download the original UHD images. Set a photo on one display or let your desktop change each day. Built with Native Shell and Rust for Windows and Linux.",
+  "category": "media",
+  "platforms": ["Windows", "Linux"],
+  "website": null,
+  "source": "https://github.com/pandaligx/bing-wallpaper-lib",
+  "publishedAt": "2026-12-03T00:00:00+08:00",
+  "previews": ["preview0.png", "preview1.png"]
+}
