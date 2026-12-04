@@ -1,0 +1,17 @@
+{
+  "id": "kumu",
+  "name": "Kumu",
+  "author": "yankewei",
+  "description": "A native macOS workspace that runs several terminal AI coding agents side by side: split panes with real agent TUIs, one sidebar of live agent status, macOS notifications when an agent needs you, and an artifacts reader for what agents publish.",
+  "category": "dev",
+  "platforms": [
+    "macOS"
+  ],
+  "website": null,
+  "source": "https://github.com/yankewei/kumu",
+  "building": true,
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "previews": [
+    "preview0.png"
+  ]
+}
