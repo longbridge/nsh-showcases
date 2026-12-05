@@ -2,6 +2,13 @@
 
 This repository takes two kinds of submissions: apps built with Native Shell in `apps/`, and libraries, components, templates and tools for Native Shell in `directory/`. The sections below cover apps; directory entries only need `directory/<id>/manifest.json` as described in [README.md](README.md#submit-a-directory-entry), with no screenshots or README.
 
+## Acceptance
+
+App Stories is a curated gallery, not a directory of every NSH app. Maintainers may decline any submission that is not ready to represent Native Shell, even when CI passes:
+
+- **The app must be complete.** It should be a usable product with a finished, consistent interface, not a prototype, demo, tutorial exercise or early work in progress. Resubmit once the app is further along.
+- **The screenshots must look good.** Beyond the technical rules below, they should be polished and attractive: realistic content, careful layout, consistent visual style and no rough or unfinished areas. Plain or rough captures are declined.
+
 ## Listing and Featured
 
 Every merged app PR is listed in App Stories. Featured placement is not guaranteed. Maintainers select and periodically adjust Featured apps based on project history, implementation, completeness and quality, aiming to highlight complete, representative products as applications evolve.
@@ -70,4 +77,4 @@ CI checks file size, links (including references and encoded URLs), media paths,
 
 ## Review and publication
 
-Run `bun install --frozen-lockfile`, `bun test` and `bun run validate`, then open a PR. Maintainers may request better screenshots or content corrections. After merging, automation updates and commits GitHub Stars, then triggers the NSH repository's `website.yml` to load the latest catalog and publish nsh.dev. Stars are also refreshed weekly.
+Run `bun install --frozen-lockfile`, `bun test` and `bun run validate`, then open a PR. Maintainers may request better screenshots or content corrections, or decline apps that do not meet the [acceptance](#acceptance) bar. After merging, automation updates and commits GitHub Stars, then triggers the NSH repository's `website.yml` to load the latest catalog and publish nsh.dev. Stars are also refreshed weekly.
