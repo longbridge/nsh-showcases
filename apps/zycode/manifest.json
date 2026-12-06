@@ -1,0 +1,22 @@
+{
+  "id": "zycode",
+  "name": "zycode",
+  "author": "zy1233",
+  "description": "Open-source native desktop workbench for the zycode ACP coding agent. Connects to a persistent per-user daemon for streaming chat, mid-turn steering, ephemeral /btw side chats, full-payload tool approvals, trust-gated Git diff review, and worktree management.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://zycode.dev",
+  "source": "https://github.com/zy1233/zycode",
+  "building": true,
+  "publishedAt": "2026-12-06T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png"
+  ]
+}
