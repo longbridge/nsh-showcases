@@ -2,18 +2,27 @@
   "id": "safay",
   "name": "Safay",
   "author": "gicek",
-  "description": "A two-factor authenticator for the desktop: TOTP codes from a local, end-to-end encrypted vault, Touch ID, QR codes from screen or camera, a menu bar panel and launcher integrations, and encrypted backups to iCloud, WebDAV or a folder. No account or server.",
+  "description": "A two-factor authenticator for Mac, Windows, Linux, iPhone, iPad and Android: TOTP codes from a local, end-to-end encrypted vault, biometric unlock, QR codes from screen or camera, and encrypted backups to iCloud, WebDAV, Dropbox, OneDrive or Google Drive. No account or server.",
   "category": "utility",
   "platforms": [
-    "macOS"
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
   ],
-  "website": null,
+  "website": "https://safay.gicek.com",
   "source": "https://github.com/gicek/safay",
   "publishedAt": "2026-11-18T00:00:00Z",
   "previews": [
     "preview0.png",
     "preview1.png",
-    "preview2.png"
+    "preview2.png",
+    "preview3.png",
+    "preview4.png",
+    "preview5.png",
+    "preview6.png",
+    "preview7.png"
   ],
   "stars": 5,
   "starsUpdatedAt": "2026-12-07T07:35:32.863Z"
