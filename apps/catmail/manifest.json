@@ -1,0 +1,19 @@
+{
+  "id": "catmail",
+  "name": "catmail",
+  "author": "yangkx1024",
+  "description": "A fast, local-first email client in Rust built with Native Shell for Linux, macOS and Windows: native UI without Electron, offline SQLite search with CJK support, system keyring credentials, terminal theme import, a full CLI, and a local MCP server for AI agents.",
+  "category": "work",
+  "platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "website": "https://catmail.yangkx.net/",
+  "source": "https://github.com/yangkx1024/cat-mail",
+  "publishedAt": "2026-12-07T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
