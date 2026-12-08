@@ -1,0 +1,18 @@
+{
+  "id": "feedlet",
+  "name": "Feedlet",
+  "author": "effortcheep",
+  "description": "A quiet, offline-first RSS reader with a dark-mode-first interface. Subscribe to feeds, group them into folders, search cached full text, and read offline. Full articles load automatically, with comfortable typography and saved reading positions on iOS and Android.",
+  "category": "media",
+  "platforms": ["iOS", "Android"],
+  "website": null,
+  "source": "https://github.com/effortcheep/nsh-feedlet",
+  "publishedAt": "2026-12-08T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
