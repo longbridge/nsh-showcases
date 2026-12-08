@@ -1,0 +1,25 @@
+{
+  "id": "langnext-app",
+  "name": "Langnext",
+  "author": "pzyyll",
+  "description": "A desktop translation and dictionary app built around a floating Quick Translate window: side-by-side AI and classic engines, OCR and screenshot translation, offline MDX dictionaries, text-to-speech, and Anki export.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/pzyyll/langnext-app",
+  "building": true,
+  "publishedAt": "2026-12-08T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png",
+    "preview5.png",
+    "preview6.png",
+    "preview7.png"
+  ]
+}
