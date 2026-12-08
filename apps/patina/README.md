@@ -1,6 +1,6 @@
 # Patina
 
-Patina is a free, open-source IPTV player, written in Rust with Native Shell. It is inspired by TiviMate's TV guide and is an independent project, with its own design, code and artwork, and no affiliation with TiviMate. Patina provides no channels or content. You add the playlist or account your provider gave you.
+Patina is a free, open-source IPTV player, written in Rust with Native Shell.
 
 Native releases cover Android TV and Android tablets (Android 8.0 or later), Linux x86_64, macOS 14 or later on Apple silicon, and Windows x64, which the project marks experimental. The latest stable release is v0.2.2, published with the repository's GitHub Releases. In that release the macOS disk image and the Windows installer are previews: the macOS image is not signed with an Apple Developer ID and is not notarized, and the Windows installer is not Authenticode-signed. An iPad build runs on devices through the same player as the desktops and is not distributed yet. Live TV on Samsung Tizen TVs is experimental.
 

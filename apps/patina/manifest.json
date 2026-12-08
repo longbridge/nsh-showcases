@@ -2,7 +2,7 @@
   "id": "patina",
   "name": "Patina",
   "author": "Teng Lin",
-  "description": "A free, open-source IPTV player inspired by TiviMate, written in Rust on Native Shell. It plays the playlists and accounts you add and ships no channels or content. Native releases for Android TV and tablets, Linux, macOS and Windows.",
+  "description": "A free, open-source IPTV player built in Rust with Native Shell that runs natively on Android TV and tablets, Linux, macOS and Windows from one codebase. The guide shows channels on a timeline, with multiview, casting and recording.",
   "category": "media",
   "platforms": [
     "Android",
