@@ -1,0 +1,19 @@
+{
+  "id": "earbuddy",
+  "name": "EarBuddy",
+  "author": "bluedev_",
+  "description": "A Bluetooth earbud battery monitor for the Windows taskbar, built with Native Shell and no Electron. It reads the charge Windows records and never asks the earbuds. It offers a charge ring per earbud, a year heatmap of daily use and self-updates.",
+  "category": "utility",
+  "platforms": [
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/devyujie/earbuddy",
+  "publishedAt": "2026-12-08T17:01:06Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png"
+  ]
+}
