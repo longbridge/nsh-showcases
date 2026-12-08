@@ -10,15 +10,11 @@ Open Quick Translate with Alt+Shift+D on Windows or ⇧⌘D on macOS, from the t
 
 ![Quick Translate showing an English paragraph translated into Chinese by Google Web, DeepLX and an LLM, beside an ODE dictionary entry for “selection”, with the sentence-alignment preview open over the back-translation](preview1.png)
 
-![Shortcuts settings with Open Quick Translate, Screenshot Translate and Translate Selection, plus double-copy and drag-button options](preview7.png)
-
 ## Put AI and classic engines side by side
 
 Connect OpenAI, Google Gemini, Anthropic, DeepSeek or a custom endpoint through OpenAI Chat Completions, OpenAI Responses, Anthropic Messages or Gemini APIs. A preset holds a primary model, an ordered fallback chain, temperature, output-token limits, an option to skip reasoning, and prompt templates with source language, target language and text variables. Presets can sit beside DeepL API, self-hosted DeepLX, Google Cloud Translation and keyless Google Web translation, and run together in Quick Translate.
 
 ![Presets settings with LLM, Google Cloud, DeepL, Google Web and DeepLX, and an LLM model and prompt template panel](preview2.png)
-
-![A Google Gemini provider with its connection, API key and model list](preview6.png)
 
 ## Read text from a screen or an image
 
@@ -30,13 +26,9 @@ Capture a region with Alt+S on Windows or ⇧⌘S on macOS, open Screenshot Tran
 
 Import MDX files or folders with companion MDD resources. Langnext indexes them locally and renders full HTML entries, images and pronunciation audio offline. Open several dictionaries as tabs and compare a word across them, or add an AI dictionary that reads the selected word together with its surrounding sentence.
 
-![Local dictionary settings with imported MDX sources and recognised dictionaries](preview4.png)
-
 ## Listen, then keep the word
 
 Google Cloud TTS and Azure Speech read source text, translations and back-translations, with voice families, gender, per-language voice overrides, speaking rate and pitch. Dictionary entries can play their embedded audio. Send a result or a dictionary entry to an Anki deck through AnkiConnect with the profile, deck, note type, source field and translation field you choose.
-
-![Wordbook settings for an Anki deck, note type and field mapping](preview5.png)
 
 ## Native on the desktop
 
