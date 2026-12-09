@@ -1,0 +1,19 @@
+{
+  "id": "else",
+  "name": "else.bot",
+  "author": "else-bot",
+  "description": "A phone client for else.bot, a team of AI bots that runs on your own machine. Chat with each bot, approve emails and drafts, answer questions and hand over secrets privately, built with Native Shell on iOS.",
+  "category": "work",
+  "platforms": [
+    "iOS"
+  ],
+  "website": null,
+  "source": "https://github.com/else-bot/else",
+  "building": true,
+  "publishedAt": "2026-12-09T06:21:51Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
