@@ -16,7 +16,7 @@ EarBuddy is a Bluetooth earbud battery monitor that lives in the Windows taskbar
 - **Charge rings**: a ring for the left earbud and one for the right, each filled to its current charge. While the earbuds are connected, the mark in a ring can be dragged, and it springs back when let go.
 - **Usage record**: the time the earbuds stay connected adds up by day and is kept on this computer. A heatmap shows the whole year, one column a week, and the bubble under the pointer says the day and how long the earbuds were used.
 
-![The same home page in the dark theme](preview3.png)
+![The same home page in the dark theme](preview2.png)
 
 ![EarBuddy devices page: the earbuds paired with this computer, each with its connection state, charge and last connection](preview1.png)
 
@@ -24,8 +24,6 @@ EarBuddy is a Bluetooth earbud battery monitor that lives in the Windows taskbar
 
 - **One row per earbud**: connected or not, its charge, and when it was last connected.
 - **Details on demand**: where Windows keeps the charge, how a connection is told, and the device node.
-
-![EarBuddy settings page: the search field at the top, the tray icon at each charge, and the style and reading interval controls](preview2.png)
 
 ## Settings
 
