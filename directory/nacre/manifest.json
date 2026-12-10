@@ -4,8 +4,14 @@
   "author": "Lemenxzy",
   "description": "Native TSX components for Native Shell apps on desktop and touch: buttons, fields, filters, tables, overlays, chat and call widgets, with one semantic token set for light and dark and a theme generator.",
   "category": "component",
-  "platforms": ["macOS", "iOS", "Web"],
+  "platforms": [
+    "macOS",
+    "iOS",
+    "Web"
+  ],
   "source": "https://github.com/Lemenxzy/nacre",
   "website": "https://nacre.chuzilaoxu.uk",
-  "publishedAt": "2026-12-10T00:00:00Z"
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-10T13:47:47.675Z"
 }
