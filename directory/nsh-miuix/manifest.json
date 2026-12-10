@@ -1,0 +1,18 @@
+{
+  "id": "nsh-miuix",
+  "name": "nsh-miuix",
+  "author": "ShintoKosei",
+  "description": "An nshm: install with nsh add nsh-miuix. Xiaomi HyperOS 4 / Miuix UI components for TSX and Rust apps: 50+ controls with Liquid Glass optical blur, Folme spring physics, Monet dynamic color, 580 variable icons and bundled MiSans.",
+  "category": "component",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/ShintoKosei/nsh-miuix",
+  "website": "https://nsh-miuix.8526.nl",
+  "publishedAt": "2026-12-10T00:00:00Z"
+}
