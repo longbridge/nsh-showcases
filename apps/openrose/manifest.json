@@ -1,0 +1,23 @@
+{
+  "id": "openrose",
+  "name": "OpenRose",
+  "author": "DOHEX",
+  "description": "An open-source, cross-platform client for ROSE / ROSESELSA headphones. Controls battery, ANC, EQ, touch and more across 49 models, with peer-to-peer cross-device handoff and an optional LSPosed module for HyperOS Super Island and system headset integration.",
+  "category": "utility",
+  "platforms": [
+    "Android",
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "website": "https://dohex.github.io/OpenRose/",
+  "source": "https://github.com/DOHEX/OpenRose",
+  "building": true,
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png"
+  ]
+}
