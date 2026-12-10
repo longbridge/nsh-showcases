@@ -20,14 +20,12 @@ Lane pairs a Rust core with a Native Shell desktop interface (native AppKit, Win
 - **Parallel Squad workflows**: Run multiple agents across frames simultaneously with live canvas cursors, skill auto-discovery, and durable SQLite chat history with full-text search.
 - **Race Board and Blind Arena**: Pit multiple agents or models side by side on the same screen prompt with live step telemetry, WCAG audit badges, optional Blind Arena model masking, and shareable Race Card PNG exports.
 
-![Lane Race Board in Dark mode configuring a side-by-side Antigravity and Claude Code comparison with Blind Arena masking](preview2.png)
-
 ## Design systems, Figma roundtrip, and code export
 
 - **OKLCH tokens and Rust audits**: Manage Light and Dark W3C DTCG tokens directly in the Theme inspector with live WCAG contrast checks, icon checks, and layout audits.
 - **Figma and multi-format export**: Import frames and tokens from Figma URLs, pasted Figma SVG/JSON, or local HTML and CSS token files. Export standalone offline HTML prototypes, pure-vector Figma SVG, React with Tailwind v4, SwiftUI views, PNG snapshots, and design tokens in CSS, Tailwind, W3C DTCG, SwiftUI, and Figma Variables JSON.
 - **Local repo sync and MCP**: Link any Lane project to a local Git repository to pull brand tokens and export components directly into your codebase, or connect external coding agents through Lane's built-in loopback MCP server.
 
-![Lane Light mode workspace showing the Relay Web and iOS frames, DOM layer tree, and Frame and Appearance Properties inspector](preview3.png)
+![Lane Light mode workspace showing the Relay Web and iOS frames, DOM layer tree, and Frame and Appearance Properties inspector](preview2.png)
 
 [GitHub repository](https://github.com/phgoff/lane)
