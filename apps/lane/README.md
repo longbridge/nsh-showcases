@@ -26,6 +26,4 @@ Lane pairs a Rust core with a Native Shell desktop interface (native AppKit, Win
 - **Figma and multi-format export**: Import frames and tokens from Figma URLs, pasted Figma SVG/JSON, or local HTML and CSS token files. Export standalone offline HTML prototypes, pure-vector Figma SVG, React with Tailwind v4, SwiftUI views, PNG snapshots, and design tokens in CSS, Tailwind, W3C DTCG, SwiftUI, and Figma Variables JSON.
 - **Local repo sync and MCP**: Link any Lane project to a local Git repository to pull brand tokens and export components directly into your codebase, or connect external coding agents through Lane's built-in loopback MCP server.
 
-![Lane Light mode workspace showing the Relay Web and iOS frames, DOM layer tree, and Frame and Appearance Properties inspector](preview2.png)
-
 [GitHub repository](https://github.com/phgoff/lane)
