@@ -1,0 +1,10 @@
+{
+  "id": "nsh-vue",
+  "name": "nsh-vue",
+  "author": "Snoozyman",
+  "description": "Write Native Shell apps as Vue single-file components. A Rust compiler turns .vue files into NSH TSX, and a small runtime brings refs, computed, watch, Pinia-style stores and a router built on NSH's navigation stack.",
+  "category": "tool",
+  "source": "https://github.com/Snoozyman/nsh-vue",
+  "website": null,
+  "publishedAt": "2026-12-11T00:00:00Z"
+}
