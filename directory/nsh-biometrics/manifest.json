@@ -1,0 +1,17 @@
+{
+  "id": "nsh-biometrics",
+  "name": "nsh-biometrics",
+  "author": "SuperNSH",
+  "description": "Biometric and device-credential authentication for Native Shell apps in Rust and TSX: Face ID, Touch ID, Android biometrics, Windows Hello and polkit on Linux. The API follows Flutter's local_auth.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/SuperNSH/biometrics",
+  "website": "https://supernsh.github.io/biometrics/",
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
