@@ -1,0 +1,14 @@
+{
+  "id": "nsh-skia",
+  "name": "nsh-skia",
+  "author": "SuperNSH",
+  "description": "Skia for Native Shell apps: react-native-skia's API on skia-safe. <Canvas> with Circle, Path, gradients, blurs and masks, plus the imperative Skia object, with nodes kept in Rust and updated by signals.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Linux"
+  ],
+  "source": "https://github.com/SuperNSH/skia",
+  "website": null,
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
