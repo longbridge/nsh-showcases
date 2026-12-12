@@ -1,0 +1,18 @@
+{
+  "id": "nsh-perform",
+  "name": "nsh-perform",
+  "author": "brynnjustherenow",
+  "description": "An nshm: install with nsh add github:brynnjustherenow/nsh-perform. Drive iOS Dynamic Island & Live Activities with declarative NSH TSX/Rust components while keeping NSH reactivity, Tailwind styling and a Web/Desktop simulator — plus Spinner, UndoToast and GroupCard.",
+  "category": "component",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/brynnjustherenow/nsh-perform",
+  "website": "https://brynnjustherenow.github.io/nsh-perform/",
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
