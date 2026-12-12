@@ -1,0 +1,10 @@
+{
+  "id": "nsh-neobrutalism",
+  "name": "nsh-neobrutalism",
+  "author": "eeee0717",
+  "description": "Neobrutalism UI component library for Native Shell, porting ekmas/neobrutalism-components with 53 TSX components on nsh/base, 30 live-switchable palettes, 2px borders, hard offset shadows, interactive docs, an agent skill, and an Oxlint preset.",
+  "category": "component",
+  "source": "https://github.com/eeee0717/nsh-neobrutalism",
+  "website": "https://eeee0717.github.io/nsh-neobrutalism/",
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
