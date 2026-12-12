@@ -1,0 +1,20 @@
+{
+  "id": "commahash",
+  "name": "CommaHash",
+  "author": "RusticStack",
+  "description": "A calm native desktop studio for Markdown, MDX, Obsidian notes, and CSV/TSV tables. Pairs an NSH interface with a native Rust engine for fast multi-megabyte CSV tables, live rich editing, A4 page preview, and off-thread PDF and DOCX export.",
+  "category": "work",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/RusticStack/CommaHash",
+  "publishedAt": "2026-12-11T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
