@@ -1,0 +1,18 @@
+{
+  "id": "nsh-secure-storage",
+  "name": "nsh-secure-storage",
+  "author": "SuperNSH",
+  "description": "Secure key-value storage for Native Shell apps in Rust and TSX, backed by each platform's secret store: Keychain, AndroidKeyStore, Credential Manager and Secret Service. A port of flutter_secure_storage with stable error codes.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/SuperNSH/secure-storage",
+  "website": "https://supernsh.github.io/secure-storage/",
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
