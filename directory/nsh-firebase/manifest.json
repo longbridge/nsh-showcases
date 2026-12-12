@@ -1,0 +1,18 @@
+{
+  "id": "nsh-firebase",
+  "name": "nsh-firebase",
+  "author": "SuperNSH",
+  "description": "Firebase for Native Shell apps in Rust and TSX: Auth, Firestore, Realtime Database, Storage, Functions, AI Logic, Remote Config, App Check, Analytics, Messaging, Crashlytics and more, with the same calls and error codes in both.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/SuperNSH/firebase",
+  "website": "https://supernsh.github.io/firebase/",
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
