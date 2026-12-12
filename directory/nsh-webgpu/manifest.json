@@ -1,0 +1,18 @@
+{
+  "id": "nsh-webgpu",
+  "name": "nsh-webgpu",
+  "author": "SuperNSH",
+  "description": "WebGPU for Native Shell apps: react-native-webgpu's API (navigator.gpu, <Canvas>, useDevice and the GPU* classes) running on wgpu, on Metal, Vulkan, DX12, GLES and the browser.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/SuperNSH/webgpu",
+  "website": null,
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
