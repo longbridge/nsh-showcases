@@ -1,0 +1,10 @@
+{
+  "id": "supernsh-icons",
+  "name": "supernsh-icons",
+  "author": "SuperNSH",
+  "description": "Every Iconify set for Native Shell apps, about 465,000 icons in 260 sets, as one Icon component in Rust and TSX. One-color icons follow the theme, only the icons an app names ship, and a CLI builds icon fonts.",
+  "category": "component",
+  "source": "https://github.com/SuperNSH/icons",
+  "website": "https://supernsh.github.io/icons/",
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
