@@ -1,0 +1,15 @@
+{
+  "id": "nshvm",
+  "name": "nshvm",
+  "author": "AkaraChen",
+  "description": "Fast, cross-platform Native Shell (nsh) version manager written in Rust. Supports .nsh_version, semver ranges, aliases, shell cd hooks, system proxy, SHA-256 verification, and self-update.",
+  "category": "tool",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/AkaraChen/nshvm",
+  "website": null,
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
