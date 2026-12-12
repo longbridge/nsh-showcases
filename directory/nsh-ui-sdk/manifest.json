@@ -2,7 +2,7 @@
   "id": "nsh-ui-sdk",
   "name": "nsh-ui-sdk",
   "author": "realmorrisliu",
-  "description": "An nshm: install with nsh add github:realmorrisliu/nsh-ui-sdk (or cargo add nsh-ui-nsh). 15 headless TSX primitives & Rust parts, accessible behaviors, contract testing, and a semantic runtime Agent Bridge (nsh-agent/0.3) with HMAC guardrails and MCP server.",
+  "description": "Headless UI for Native Shell apps in TSX and Rust. Compose accessible controls, test their behavior and let agents inspect and operate them through a semantic bridge. Install with nsh add github:realmorrisliu/nsh-ui-sdk or cargo add nsh-ui-sdk. Optional MCP server.",
   "category": "library",
   "source": "https://github.com/realmorrisliu/nsh-ui-sdk",
   "website": "https://realmorrisliu.github.io/nsh-ui-sdk/",
