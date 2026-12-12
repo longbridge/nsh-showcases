@@ -1,0 +1,21 @@
+{
+  "id": "patina",
+  "name": "Patina",
+  "author": "Teng Lin",
+  "description": "A free, open-source IPTV player built in Rust with Native Shell that runs natively on Android TV and tablets, Linux, macOS and Windows from one codebase. The guide shows channels on a timeline, with multiview, casting and recording.",
+  "category": "media",
+  "platforms": [
+    "Android",
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/teng-lin/patina-iptv",
+  "publishedAt": "2026-12-08T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
