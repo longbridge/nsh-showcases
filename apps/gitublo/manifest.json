@@ -1,0 +1,18 @@
+{
+  "id": "gitublo",
+  "name": "Gitublo",
+  "author": "kernoeb",
+  "description": "A read-only Git dashboard for macOS and Linux built with Native Shell: every repository, branch, worktree, merge request and pipeline in one window, with character-level diffs, ⌘K search and live updates.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/kernoeb/gitublo",
+  "publishedAt": "2026-12-12T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
