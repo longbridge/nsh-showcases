@@ -50,6 +50,6 @@ Twenty crates live under crates/. Eleven of them are sans-IO. Scenario tests run
 
 Patina is licensed AGPL-3.0-only.
 
-The Linux pictures show a viewer's own playlist. Channel names, logos and programs belong to their owners, who have no affiliation with Patina.
+The Linux screenshots use a demo playlist of public-domain footage and a local XMLTV guide. The player shows *Ghostly Octopus*, courtesy of the NOAA Office of Ocean Exploration and Research, 2016 Hohonu Moana. Channel thumbnails come from NOAA Ocean Exploration, NASA and the USGS Hawaiian Volcano Observatory.
 
 [Patina on GitHub](https://github.com/teng-lin/patina-iptv)
