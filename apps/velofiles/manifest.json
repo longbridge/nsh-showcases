@@ -4,9 +4,17 @@
   "author": "shixiaozhong",
   "description": "A fast, lightweight native Windows file explorer built with Native Shell and Rust: tabs, dual pane, Miller columns, Spacebar Quick Look for code, images, PDF and 3D models, Git status overlays, archives as folders and instant NTFS search.",
   "category": "utility",
-  "platforms": ["Windows"],
+  "platforms": [
+    "Windows"
+  ],
   "website": null,
   "source": "https://github.com/shixiaozhong/VeloFiles",
   "publishedAt": "2026-12-12T00:00:00Z",
-  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ],
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-12T03:40:35.028Z"
 }
