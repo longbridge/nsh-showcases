@@ -1,0 +1,15 @@
+{
+  "id": "nsh-browsers",
+  "name": "nsh-browsers",
+  "author": "AkaraChen",
+  "description": "An nshm: install with nsh add nsh-browsers. Cross-platform installed browser enumeration and targeted URL launching for Native Shell apps in Rust and TSX.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/AkaraChen/nsh-browsers",
+  "website": "https://crates.io/crates/nsh-browsers",
+  "publishedAt": "2026-12-12T00:00:00Z"
+}
