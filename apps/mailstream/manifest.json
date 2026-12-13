@@ -1,0 +1,20 @@
+{
+  "id": "mailstream",
+  "name": "Mailstream",
+  "author": "taooceros",
+  "description": "A fast, local-first email, chat, and calendar client for Gmail and Outlook, built in Rust with Native Shell. Direct provider sync, Turso SQLite cache, on-device AI triage, peer-to-peer device sync, and a programmable CLI for humans and AI agents.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Android",
+    "Linux",
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/taooceros/mailstream",
+  "publishedAt": "2026-12-13T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
