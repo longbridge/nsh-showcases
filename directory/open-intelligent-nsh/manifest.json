@@ -1,0 +1,10 @@
+{
+  "id": "open-intelligent-nsh",
+  "name": "Open Intelligent NSH",
+  "author": "jixoai",
+  "description": "The Open Intelligent UI component inventory ported to Native Shell as a TSX component library in a solid-glass visual language: 55 components built on nsh/base, theme tokens, Lucide icons and a catalog app that renders every entry.",
+  "category": "component",
+  "source": "https://github.com/jixoai/open-intelligent-nsh",
+  "website": "https://open-intelligent-nsh.jixoai.com",
+  "publishedAt": "2026-12-13T00:00:00Z"
+}
