@@ -1,0 +1,17 @@
+{
+  "id": "cadio",
+  "name": "CADIO",
+  "author": "thinksmart-systems",
+  "description": "3D CAD for people and agents. Model visually or in a live two-way Rust DSL on a deterministic pure-Rust B-Rep and NURBS kernel, verify geometry with the CLI and MCP server, and review changes in Git.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Linux"
+  ],
+  "website": "https://usecad.io",
+  "source": "https://github.com/thinksmart-systems/cadio",
+  "publishedAt": "2026-12-14T17:30:00+08:00",
+  "previews": [
+    "preview0.png"
+  ]
+}
