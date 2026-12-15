@@ -2,7 +2,7 @@
   "id": "nacre",
   "name": "nacre",
   "author": "Lemenxzy",
-  "description": "Native TSX components for Native Shell apps on desktop and touch: buttons, fields, filters, tables, overlays, chat and call widgets, with one semantic token set for light and dark and a theme generator.",
+  "description": "Write components in TSX, native UI powered by Rust. 160+ components for Native Shell desktop and touch apps, from tables and filters to chat and call widgets. Token themes with brand skins and light/dark, accessible and tested, four languages built in, MCP for AI assistants.",
   "category": "component",
   "platforms": [
     "macOS",
