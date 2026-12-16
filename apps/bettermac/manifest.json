@@ -1,0 +1,20 @@
+{
+  "id": "bettermac",
+  "name": "BetterMac",
+  "author": "yee94",
+  "description": "Open-source native macOS utility built with Native Shell and Rust that combines modifier-based window drag/resize and edge snapping, 120Hz external-mouse smooth scrolling and gestures, and a leader-key quick launcher with a floating Liquid Glass HUD.",
+  "category": "utility",
+  "platforms": [
+    "macOS"
+  ],
+  "website": null,
+  "source": "https://github.com/yee94/BetterMac",
+  "publishedAt": "2026-12-16T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
