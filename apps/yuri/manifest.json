@@ -1,0 +1,24 @@
+{
+  "id": "yuri",
+  "name": "Yuri",
+  "author": "yee94",
+  "description": "Open-source native workspace for OpenCode rebuilt with Native Shell and Rust across macOS, Windows, iOS, Android, and Linux. 46 MB installer, 210 ms cold start, 454 MB RAM across 20 concurrent agents, with Git diffs, remote SSH/Relay, IM assistants, and schedules.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "iOS",
+    "Android"
+  ],
+  "website": "https://useyuri.top",
+  "source": "https://github.com/yee94/yuri",
+  "publishedAt": "2026-12-16T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
