@@ -1,0 +1,20 @@
+{
+  "id": "nex",
+  "name": "Nex",
+  "author": "huacnlee",
+  "description": "A cross-platform terminal with sessions, tabs and split panes, a command palette for every action, agent activity at a glance, and programs that keep running after you close the window.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://huacnlee.github.io/nex/",
+  "source": "https://github.com/huacnlee/nex",
+  "publishedAt": "2026-12-16T21:45:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}

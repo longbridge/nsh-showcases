@@ -27,10 +27,13 @@ export async function refreshStars(apps, { request = fetch, now = new Date().toI
 }
 
 // Featured apps are listed by GitHub Stars, highest first. Ties and unknown
-// counts keep their current relative order.
-export function sortFeatured(featured: string[], stars: Map<string, number | null | undefined>) {
+// counts keep their current relative order. Pinned apps (featured-pinned.json)
+// stay at the top in their listed order.
+export function sortFeatured(featured: string[], stars: Map<string, number | null | undefined>, pinned: string[] = []) {
   const count = id => (Number.isInteger(stars.get(id)) ? stars.get(id) : -1);
-  return featured.map((id, index) => ({ id, index })).sort((a, b) => count(b.id) - count(a.id) || a.index - b.index).map(entry => entry.id);
+  const top = pinned.filter(id => featured.includes(id));
+  const rest = featured.filter(id => !top.includes(id));
+  return [...top, ...rest.map((id, index) => ({ id, index })).sort((a, b) => count(b.id) - count(a.id) || a.index - b.index).map(entry => entry.id)];
 }
 
 async function sortFeaturedFile(root: string, apps) {
@@ -39,7 +42,10 @@ async function sortFeaturedFile(root: string, apps) {
   try { text = await readFile(path, 'utf8'); }
   catch (error) { if (error.code === 'ENOENT') return false; throw error; }
   const featured = JSON.parse(text);
-  const sorted = sortFeatured(featured, new Map(apps.map(app => [app.id, app.stars])));
+  let pinned = [];
+  try { pinned = JSON.parse(await readFile(join(root, 'featured-pinned.json'), 'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
+  const sorted = sortFeatured(featured, new Map(apps.map(app => [app.id, app.stars])), pinned);
   if (sorted.every((id, index) => id === featured[index])) return false;
   await writeFile(path, `${JSON.stringify(sorted)}\n`);
   return true;

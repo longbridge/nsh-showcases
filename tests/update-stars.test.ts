@@ -93,6 +93,11 @@ test('sorts Featured apps by stars, keeping ties and unknown counts in place', (
   assert.deepEqual(sortFeatured(['a', 'd', 'b', 'c', 'e'], stars), ['b', 'a', 'c', 'e', 'd']);
 });
 
+test('keeps pinned Featured apps first in their listed order', () => {
+  const stars = new Map([['a', 5], ['b', 50], ['p', 1]]);
+  assert.deepEqual(sortFeatured(['a', 'b', 'p'], stars, ['p', 'missing']), ['p', 'b', 'a']);
+});
+
 test('reorders featured.json after refreshing stars and leaves a sorted file untouched', async t => {
   const root = await mkdtemp(join(tmpdir(), 'stars-featured-'));
   t.after(() => rm(root, { recursive: true, force: true }));

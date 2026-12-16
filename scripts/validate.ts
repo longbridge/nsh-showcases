@@ -133,6 +133,10 @@ export async function validateCatalog(root) {
   assert(ids.length, 'The catalog must not be empty');
   const featured = JSON.parse(await readFile(join(root, 'featured.json'), 'utf8'));
   assert(Array.isArray(featured) && new Set(featured).size === featured.length && featured.every(id => ids.includes(id)), 'Invalid featured.json');
+  let pinned = [];
+  try { pinned = JSON.parse(await readFile(join(root, 'featured-pinned.json'), 'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
+  assert(Array.isArray(pinned) && new Set(pinned).size === pinned.length && pinned.every(id => featured.includes(id)), 'Invalid featured-pinned.json: every pinned app must be in featured.json');
   return ids.length;
 }
 

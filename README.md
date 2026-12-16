@@ -65,7 +65,7 @@ apps/
 
 Featured apps appear first, in `featured.json` order. Other apps form a separate group with newest-first and GitHub Stars sorting. Search includes names, authors, descriptions and platforms.
 
-The root `featured.json` is an ordered array of app IDs, for example `["nsh-gallery"]`. Maintainers choose its members; it is the single source for Featured membership. Automation keeps it sorted by GitHub Stars, highest first, each time it refreshes stars; ties and apps without a count keep their relative order. IDs must be unique and refer to existing apps; an empty array is allowed. Do not add a `featured` field to `manifest.json`.
+The root `featured.json` is an ordered array of app IDs, for example `["nsh-gallery"]`. Maintainers choose its members; it is the single source for Featured membership. Automation keeps it sorted by GitHub Stars, highest first, each time it refreshes stars; ties and apps without a count keep their relative order. Apps listed in the optional root `featured-pinned.json` (for example `["nex"]`) stay at the top in that order and are not re-sorted; each must also be in `featured.json`. IDs must be unique and refer to existing apps; an empty array is allowed. Do not add a `featured` field to `manifest.json`.
 
 ## Optional product README
 
