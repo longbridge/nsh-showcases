@@ -1,0 +1,12 @@
+{
+  "id": "ntv",
+  "name": "NTV",
+  "author": "Ackites",
+  "description": "Cross-platform media player and plugin framework for Android, Android TV and Windows. Built-in libmpv playback with HDR and HDMI passthrough, Stremio addons, BitTorrent, WebDAV and SMB sources, and a 10-foot TV interface.",
+  "category": "media",
+  "platforms": ["Android", "Windows"],
+  "website": "https://github.com/Ackites/NTV",
+  "source": "https://github.com/Ackites/NTV",
+  "publishedAt": "2026-12-18T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
