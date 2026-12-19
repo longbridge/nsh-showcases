@@ -1,0 +1,10 @@
+{
+  "id": "nsh-icons",
+  "name": "nsh-icons",
+  "author": "honsunrise",
+  "description": "Offline vector and animated icons for Native Shell apps in Rust and TSX: 475,600+ icons across 267 collections, including Kubai, Lucide, Tabler, Line MD, and Lucide Animated, with native hover playback, decimal stroke width, and per-collection crates.",
+  "category": "component",
+  "source": "https://github.com/honsunrise/nsh-icons",
+  "website": "https://honsunrise.github.io/nsh-icons/",
+  "publishedAt": "2026-12-19T00:00:00Z"
+}
