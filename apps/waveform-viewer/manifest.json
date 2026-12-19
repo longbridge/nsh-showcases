@@ -1,0 +1,20 @@
+{
+  "id": "waveform-viewer",
+  "name": "Waveform Viewer",
+  "author": "weiwangfds",
+  "description": "Offline oscilloscope waveform viewer built with Native Shell and Rust. Browse large multi-channel CSV captures with smooth zoom and pan, measurements, sketch annotations, and a bilingual interface.",
+  "category": "utility",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/weiwangfds/waveform-viewer",
+  "publishedAt": "2026-12-19T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
