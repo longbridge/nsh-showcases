@@ -1,0 +1,18 @@
+{
+  "id": "nsh-m3",
+  "name": "nsh-m3",
+  "author": "H2Sxxa",
+  "description": "An nshm: install with nsh add nsh-m3. Material 3 Expressive (M3E) components and design system for TSX and Rust apps: 40+ controls with dynamic color schemes, spring motion physics, 35 morphing shapes, pointer-captured gestures, and Material Symbols icons.",
+  "category": "component",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/H2Sxxa/nsh-m3",
+  "website": "https://h2sxxa.github.io/nsh-m3/",
+  "publishedAt": "2026-12-20T00:00:00Z"
+}
