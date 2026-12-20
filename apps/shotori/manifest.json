@@ -1,0 +1,12 @@
+{
+  "id": "shotori",
+  "name": "Shotori",
+  "author": "mengh04",
+  "description": "Capture a region on Wayland, mark it up and copy it in one pass. Pin a reference, stitch a scrolling page or extract text offline.",
+  "category": "utility",
+  "platforms": ["Linux"],
+  "website": "https://shotori.mengh04.top/",
+  "source": "https://github.com/shotori-screenshot/shotori",
+  "publishedAt": "2026-12-20T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}
