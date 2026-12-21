@@ -1,0 +1,20 @@
+{
+  "id": "openbitfun",
+  "name": "OpenBitFun",
+  "author": "openBitFun",
+  "description": "An open-source agent workspace with a Rust agent runtime: multi-agent sessions, a scheduled task board, models, MCP and permission rules, synced in real time across desktop, phone and browser.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://openbitfun.com/",
+  "source": "https://github.com/openBitFun/OpenBitFun",
+  "publishedAt": "2026-12-21T18:00:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
