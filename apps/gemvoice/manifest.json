@@ -1,0 +1,19 @@
+{
+  "id": "gemvoice",
+  "name": "GemVoice",
+  "author": "Thuong Tin Ho",
+  "description": "Voice dictation and file transcription for macOS and Windows. Hold a shortcut, speak, and the text is pasted into the focused app. Batch or live words on a floating HUD, custom vocabulary, history and speaker-labeled file transcripts, powered by Google Gemini.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/thuongtin/gemvoice",
+  "publishedAt": "2026-12-21T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
