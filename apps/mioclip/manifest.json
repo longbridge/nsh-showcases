@@ -1,0 +1,18 @@
+{
+  "id": "mioclip",
+  "name": "MioClip",
+  "author": "mioclip",
+  "description": "A native Windows selection toolbar in the spirit of PopClip: select text in any app to search, translate, copy, open links or run QuickJS and shell extensions, with per-app and per-site rules, usage stats and zero idle CPU.",
+  "category": "utility",
+  "platforms": [
+    "Windows"
+  ],
+  "website": "https://mioclip.github.io/",
+  "source": "https://github.com/mioclip/mioclip",
+  "publishedAt": "2026-12-21T18:00:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
