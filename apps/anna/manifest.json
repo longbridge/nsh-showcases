@@ -1,0 +1,23 @@
+{
+  "id": "anna",
+  "name": "ANNA",
+  "author": "villatothesea",
+  "description": "A local-first native AI orchestration workbench built with Rust and Native Shell. One global orchestrator dispatches parallel CLI workers in isolated Git worktrees, with live diff review, multi-channel releases, and an E2EE mobile companion.",
+  "category": "dev",
+  "platforms": [
+    "Windows",
+    "Web"
+  ],
+  "website": "https://anna.quair.one",
+  "source": "https://github.com/villatothesea/anna",
+  "building": true,
+  "publishedAt": "2026-12-21T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png",
+    "preview5.png"
+  ]
+}
