@@ -2,9 +2,13 @@
   "id": "618player",
   "name": "618player",
   "author": "re-ton618",
-  "description": "The infinitely dense with features, yet paradoxically lightweight Rust music player.",
+  "description": "A lightweight tiling manager-esque music player for audiophiles.",
   "category": "media",
-  "platforms": ["Windows", "Linux", "Android"],
+  "platforms": [
+    "Windows",
+    "Linux",
+    "Android"
+  ],
   "website": "https://the618.app/618player",
   "source": "https://github.com/re-ton618/618player",
   "building": false,
@@ -12,10 +16,6 @@
   "previews": [
     "preview0.png",
     "preview1.png",
-    "preview2.png",
-    "preview3.png",
-    "preview4.png",
-    "preview5.png",
-    "preview6.png"
+    "preview2.png"
   ]
 }
