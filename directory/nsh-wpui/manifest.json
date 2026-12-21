@@ -1,0 +1,18 @@
+{
+  "id": "nsh-wpui",
+  "name": "nsh-wpui",
+  "author": "xxnuo",
+  "description": "An nshm: install with nsh add github:xxnuo/nsh-wpui. Windows Phone (Metro & Modern UI) component library and OS shell for Rust and TSX apps: 100+ controls, OLED dark/light themes with 20 WP8 & 10 WP7 accents, 1,263 WindowsIcons, Turnstile/Tilt motion, and 21 built-in apps.",
+  "category": "component",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/xxnuo/nsh-wpui",
+  "website": "https://xxnuo.github.io/nsh-wpui/",
+  "publishedAt": "2026-12-21T00:00:00Z"
+}
