@@ -1,0 +1,18 @@
+{
+  "id": "nsh-solid-glass",
+  "name": "nsh-solid-glass",
+  "author": "jixoai",
+  "description": "Solid Glass: a shadcn/ui-derived native component kit for Native Shell with 257 components, three window shells (AppShell, NativeShell, UnifiedShell), theme tokens, continuous corners, shared motion and a live searchable Components Preview. MIT.",
+  "category": "component",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/jixoai/nsh-solid-glass",
+  "website": "https://nsh-solid-glass.jixoai.com",
+  "publishedAt": "2026-12-21T00:00:00Z"
+}
