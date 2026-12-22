@@ -1,0 +1,18 @@
+{
+  "id": "618wow",
+  "name": "618wow",
+  "author": "re-ton618",
+  "description": "A lightweight World of Warcraft addon manager.",
+  "category": "utility",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://the618.app/618wow",
+  "source": "https://github.com/re-ton618/618wow",
+  "building": false,
+  "publishedAt": "2026-12-21T00:00:00Z",
+  "previews": [
+    "preview0.png"
+  ]
+}
