@@ -1,0 +1,13 @@
+{
+  "id": "618git",
+  "name": "618git",
+  "author": "re-ton618",
+  "description": "A native Git client that runs the Git you already have.",
+  "category": "dev",
+  "platforms": ["Windows", "Linux"],
+  "website": "https://the618.app/618git",
+  "source": "https://github.com/re-ton618/618git",
+  "building": false,
+  "publishedAt": "2026-12-21T00:00:00Z",
+  "previews": ["preview0.png"]
+}
