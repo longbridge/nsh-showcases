@@ -1,0 +1,17 @@
+{
+  "id": "katno",
+  "name": "Katno",
+  "author": "ethinx",
+  "description": "A macOS app for digging through music crates and following musical connections. Flip through your record collection on a tactile shelf and uncover curated tracks along any mood, era, or sound.",
+  "category": "media",
+  "platforms": [
+    "macOS"
+  ],
+  "website": "https://katno.fm",
+  "source": null,
+  "publishedAt": "2026-12-22T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
