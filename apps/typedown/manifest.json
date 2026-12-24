@@ -1,0 +1,12 @@
+{
+  "id": "typedown",
+  "name": "TypeDown",
+  "author": "DejavuMoe",
+  "description": "A native Markdown editor for calm writing. Formulas, tables, code and Mermaid diagrams take shape as you type, unedited Markdown is saved byte for byte, and notes export to PDF, PNG or HTML. No WebView, no account.",
+  "category": "work",
+  "platforms": ["macOS", "Windows", "Linux"],
+  "website": "https://typedown.wz.io",
+  "source": "https://github.com/DejavuMoe/TypeDown",
+  "publishedAt": "2026-12-24T11:11:25Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
