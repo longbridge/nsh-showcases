@@ -1,0 +1,12 @@
+{
+  "id": "mihobar",
+  "name": "MihoBar",
+  "author": "leeechsh",
+  "description": "A lightweight native macOS menu bar client for mihomo. Switch modes, profiles and proxy groups from a compact panel, and open the full dashboard for connections, traffic usage, logs, rules and overrides.",
+  "category": "utility",
+  "platforms": ["macOS"],
+  "website": null,
+  "source": "https://github.com/leeechsh/MihoBar",
+  "publishedAt": "2026-12-24T11:11:25Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
