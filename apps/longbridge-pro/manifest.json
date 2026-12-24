@@ -1,0 +1,20 @@
+{
+  "id": "longbridge-pro",
+  "name": "Longbridge Pro",
+  "author": "Longbridge",
+  "description": "A desktop app for trading securities, built for high performance, high refresh rates and no room for error. Its asset features, Price Alerts and Message Center are built with Native Shell and in production. The first two also ship on iOS and Android.",
+  "category": "finance",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://longbridge.com/desktop",
+  "source": null,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
