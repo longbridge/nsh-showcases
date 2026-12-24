@@ -1,0 +1,11 @@
+{
+  "id": "nsh-storekit",
+  "name": "nsh-storekit",
+  "author": "gilbertwong96",
+  "description": "StoreKit 2 for Native Shell apps in Rust and TSX: products, purchases, subscriptions, entitlements, refunds and transaction updates.",
+  "category": "library",
+  "platforms": ["iOS", "macOS"],
+  "source": "https://github.com/gilbertwong96/nsh-storekit",
+  "website": "https://docs.rs/nsh-storekit",
+  "publishedAt": "2026-12-23T00:00:00Z"
+}
