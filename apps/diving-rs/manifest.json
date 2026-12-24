@@ -7,7 +7,8 @@
   "platforms": [
     "macOS",
     "Windows",
-    "Linux"
+    "Linux",
+    "Web"
   ],
   "website": "https://diving.vicanso.dev/",
   "source": "https://github.com/vicanso/diving-rs",
@@ -15,10 +16,7 @@
   "previews": [
     "preview0.png",
     "preview1.png",
-    "preview2.png",
-    "preview3.png",
-    "preview4.png",
-    "preview5.png"
+    "preview2.png"
   ],
   "stars": 89,
   "starsUpdatedAt": "2026-12-14T09:49:37.761Z"
