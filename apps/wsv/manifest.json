@@ -1,0 +1,17 @@
+{
+  "id": "wsv",
+  "name": "wsv",
+  "author": "ultrafastwork",
+  "description": "A native local web stack manager for Windows 11: install, start and switch versions of Nginx, PHP, MySQL, Valkey and Mailpit, and create WordPress sites on top, with no containers or virtual machine.",
+  "category": "dev",
+  "platforms": [
+    "Windows"
+  ],
+  "website": "https://wsv.ultrafast.work/",
+  "source": "https://github.com/ultrafastwork/wsv",
+  "publishedAt": "2026-12-24T17:45:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
