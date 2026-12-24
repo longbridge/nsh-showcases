@@ -27,6 +27,7 @@ Provide the required `author`, English-only `description`, and `website`/`source
 - **Keep the image clear.** Use the original resolution without stretching, upscaling or heavy compression. Text and interface details must be legible at full size. Use PNG only. Convert other image formats to PNG without resizing or cropping; renaming the extension is not sufficient.
 - **Keep the presentation clean and tidy.** Arrange representative content. Remove unrelated windows, cluttered backgrounds, context menus, tooltips, notifications and overlays obscuring the app. If a dialog or sheet is the feature being shown, retain its full parent window or screen and explain the use case in the PR.
 - **Show the real product.** Screenshots must match the current implementation. No decorative device frames, marketing overlays or collages.
+- **Keep it to three.** Commit one to three screenshots per app, each showing something the others do not. Maintainers may accept up to five for a Featured app.
 - **Choose the cover carefully.** The first filename in `previews` is the cover; the website crops it to a 16:9 card from the top, so a desktop window or a landscape screen makes the best cover. Additional screenshots should show distinct features or platforms. The detail page displays every image uncropped.
 - **Commit every preview.** `previews` may contain only filenames in the app folder, such as `preview0.png` or `preview1.png`. External URLs, absolute paths and parent-directory references are forbidden.
 
