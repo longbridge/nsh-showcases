@@ -4,9 +4,17 @@
   "author": "cctv1005s",
   "description": "A clipboard history for macOS that slides up from the bottom of the screen. Search as you type, keep what you use often on boards, and paste text, links, images and files into the app you are in. Everything stays on your Mac.",
   "category": "utility",
-  "platforms": ["macOS"],
+  "platforms": [
+    "macOS"
+  ],
   "website": null,
   "source": "https://github.com/cctv1005s/shelf",
   "publishedAt": "2026-12-25T04:24:14Z",
-  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ],
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-25T13:56:24.940Z"
 }

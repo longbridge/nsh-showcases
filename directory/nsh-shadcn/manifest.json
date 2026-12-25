@@ -4,8 +4,17 @@
   "author": "caoxing9",
   "description": "shadcn/ui for Native Shell, written in Rust: shadcn's components with its own classes, props and themes, on nsh/base's behavior. For Rust and TSX apps, with a live demo of every component. An nshm: install with nsh add nsh-shadcn.",
   "category": "component",
-  "platforms": ["iOS", "Android", "macOS", "Windows", "Linux", "Web"],
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
   "source": "https://github.com/caoxing9/nsh-shadcn",
   "website": "https://caoxing9.github.io/nsh-shadcn/",
-  "publishedAt": "2026-12-25T00:00:00Z"
+  "publishedAt": "2026-12-25T00:00:00Z",
+  "stars": 29,
+  "starsUpdatedAt": "2026-12-25T13:56:24.940Z"
 }
