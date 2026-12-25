@@ -1,0 +1,20 @@
+{
+  "id": "super-looi",
+  "name": "Super-LOOI",
+  "author": "GrinZero",
+  "description": "Turn any spare phone into an open-source desk robot and personal AI agent—no vendor cloud required. Talk live with Hey LOOI, generate interactive UI panels on-device, control your smart home, host tabletop games, or dock it on a LOOI base for a physical body.",
+  "category": "work",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "website": null,
+  "source": "https://github.com/GrinZero/super-looi",
+  "building": true,
+  "publishedAt": "2026-12-22T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
