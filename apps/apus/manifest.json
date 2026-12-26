@@ -2,7 +2,7 @@
   "id": "apus",
   "name": "Apus",
   "author": "hengistchan",
-  "description": "Open-source native macOS 15+ screenshot and 120fps ProMotion screen recording app built with Rust and Native Shell (NSH). Includes Smart Snap, vector annotations, offline Vision OCR, bidirectional scroll capture, fMP4 recording, and Smart Pin.",
+  "description": "Open-source native macOS 15+ screenshot and 120fps ProMotion screen recording app built with Rust and Native Shell (NSH). Features Smart Snap, vector annotations, offline OCR & QR detection, scroll capture, pause/resume fMP4 & GIF recording, and Smart Pin.",
   "category": "utility",
   "platforms": [
     "macOS"
@@ -12,7 +12,8 @@
   "publishedAt": "2026-12-20T09:45:00Z",
   "previews": [
     "preview0.png",
-    "preview1.png"
+    "preview1.png",
+    "preview2.png"
   ],
   "stars": 4,
   "starsUpdatedAt": "2026-12-20T15:57:42.764Z"
