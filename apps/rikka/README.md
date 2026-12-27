@@ -2,8 +2,6 @@
 
 Keep your editor open on a Mac and test your build on a Windows PC. Move the pointer across the edge of the display and start typing on the other computer. Each machine runs its own apps.
 
-<video src="demo.mp4" controls></video>
-
 ## Arrange your desk once
 
 Pair nearby computers by confirming a code, then arrange their displays to match your desk. A blue line marks where the pointer can cross. Paired computers reconnect when they’re back on the same local network.
