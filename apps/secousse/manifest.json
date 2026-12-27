@@ -1,0 +1,12 @@
+{
+  "id": "secousse",
+  "name": "Secousse",
+  "author": "kernoeb",
+  "description": "A native Twitch client: low-latency lives, rewind, a grid of up to 4 streams, pop-out windows, and chat with 7TV, BTTV and FFZ emotes. It uses the system's own video player, with no web view.",
+  "category": "media",
+  "platforms": ["macOS", "Windows", "Linux", "Android"],
+  "website": "https://secousse.pages.dev",
+  "source": "https://github.com/kernoeb/secousse",
+  "publishedAt": "2026-12-27T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}
