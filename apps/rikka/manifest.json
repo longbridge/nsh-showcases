@@ -1,0 +1,12 @@
+{
+  "id": "rikka",
+  "name": "Rikka",
+  "author": "tsukiyolab",
+  "description": "Use one keyboard and mouse across Macs and Windows PCs. Drag files between screens, share a clipboard and switch inputs on compatible monitors. Rikka is free, open source and built with Rust and Native Shell.",
+  "category": "work",
+  "platforms": ["macOS", "Windows"],
+  "website": "https://rikka.tsukiyooo.com",
+  "source": "https://github.com/tsukiyolab/rikka",
+  "publishedAt": "2026-12-27T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
