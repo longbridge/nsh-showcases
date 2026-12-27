@@ -1,0 +1,12 @@
+{
+  "id": "dgc",
+  "name": "DGC",
+  "author": "sectore",
+  "description": "Dev Garbage Collector: finds build output and dependencies in your dev folders by your own rules, shows the space they take, and moves what you pick to the trash.",
+  "category": "dev",
+  "platforms": ["Linux"],
+  "website": null,
+  "source": "https://github.com/sectore/dgc",
+  "publishedAt": "2026-12-27T16:23:43Z",
+  "previews": ["preview0.png", "preview1.png"]
+}
