@@ -1,6 +1,6 @@
 # Shotori
 
-Shotori freezes your Wayland desktop so you can frame a screenshot and edit it before you copy or save it.
+Shotori is a native screenshot and recording tool for Linux (Wayland), macOS and Windows. Select a region and annotate it before copying or saving it.
 
 ![Selecting a pine island on a misty lake in Shotori](preview0.png)
 
