@@ -1,0 +1,12 @@
+{
+  "id": "nexus",
+  "name": "Nexus",
+  "author": "MareDevi",
+  "description": "A native desktop Emby and Jellyfin client with cross-server browsing, libmpv HDR playback on Windows and Wayland, real-time RIFE AI frame interpolation, 49 bundled shaders, danmaku, and watch-history sync.",
+  "category": "media",
+  "platforms": ["Windows", "Linux"],
+  "website": null,
+  "source": "https://github.com/MareDevi/nexus",
+  "publishedAt": "2026-12-29T16:00:00Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
