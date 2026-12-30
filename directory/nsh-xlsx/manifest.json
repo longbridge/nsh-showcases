@@ -1,0 +1,20 @@
+{
+  "id": "nsh-xlsx",
+  "name": "nsh-xlsx",
+  "author": "phk-mvn",
+  "description": "Complete XLSX/XLS/ODS toolkit for Native Shell (Rust & TSX): fast reading, styled report generation with charts and tables, workbook merging, and template rendering.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/phk-mvn/nsh-xlsx",
+  "website": "https://crates.io/crates/nsh-xlsx",
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T14:00:00.000Z"
+}
