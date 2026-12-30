@@ -1,0 +1,19 @@
+{
+  "id": "nsh-llm",
+  "name": "nsh-llm",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-llm. Offline on-device AI inference for Native Shell: Whisper speech transcription, local text embeddings, and ONNX Runtime sessions with CoreML, Metal, DirectML, NNAPI, and Vulkan acceleration plus capabilities.fs.read enforcement.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-llm",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

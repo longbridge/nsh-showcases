@@ -1,0 +1,20 @@
+{
+  "id": "nsh-hwinfo",
+  "name": "nsh-hwinfo",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-hwinfo. Cross-platform hardware and device telemetry for Native Shell backed by hwif: CPU, RAM/SMBIOS, disks/I/O, GPU/EDID, network/routing, power, sensors, peripherals, security, NPUs, and native OS extensions.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/honsunrise/nsh-hwinfo",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

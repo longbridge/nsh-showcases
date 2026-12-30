@@ -1,0 +1,17 @@
+{
+  "id": "nsh-serial",
+  "name": "nsh-serial",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-serial. Cross-platform serial port enumeration, UART configuration, and async evented I/O for Native Shell in Rust and TSX across Linux, macOS, and Windows, with NSH capabilities.fs.write and application enforcement.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-serial",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

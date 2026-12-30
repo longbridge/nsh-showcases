@@ -1,0 +1,17 @@
+{
+  "id": "nsh-file-watcher",
+  "name": "nsh-file-watcher",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-file-watcher. Cross-platform filesystem watcher for Native Shell (inotify, FSEvents/kqueue, ReadDirectoryChangesW) with debouncing, .gitignore/.ignore/glob filtering, rescan/error signaling, and capabilities.fs.read enforcement.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-file-watcher",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

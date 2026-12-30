@@ -1,0 +1,18 @@
+{
+  "id": "nsh-dirs",
+  "name": "nsh-dirs",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-dirs. Self-contained standard user directories for Native Shell in Rust and TSX: Linux XDG Base/user-dirs, macOS and iOS Apple paths, and Windows Known Folders, with capabilities.homeDir enforcement and no third-party dir crate deps.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-dirs",
+  "website": null,
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "nsh-autostart",
+  "name": "nsh-autostart",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-autostart. Cross-platform launch-at-login manager for Native Shell in Rust and TSX: Linux XDG Autostart (.desktop), macOS LaunchAgents (.plist), and Windows HKCU Run registry, with capabilities.application enforcement.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-autostart",
+  "website": null,
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

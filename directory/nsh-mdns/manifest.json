@@ -1,0 +1,19 @@
+{
+  "id": "nsh-mdns",
+  "name": "nsh-mdns",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-mdns. Multicast DNS (RFC 6762) and DNS-SD (RFC 6763) service discovery and advertisement for Native Shell in Rust and TSX: MdnsAdvertiser, MdnsBrowser, resolveOnce, TXT records, and NSH network.sockets capability enforcement.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-mdns",
+  "website": null,
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

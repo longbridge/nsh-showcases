@@ -1,0 +1,17 @@
+{
+  "id": "nsh-screen-capture",
+  "name": "nsh-screen-capture",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-screen-capture. Cross-platform screen, window, and region capture module and <CapturePreview /> component for Native Shell in Rust and TSX, with PNG/JPEG encoding, fs.write capability checks, and Linux/Apple/Windows adapters.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-screen-capture",
+  "website": null,
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}

@@ -4,8 +4,14 @@
   "author": "phk-mvn",
   "description": "Modbus RTU & TCP native module (nshm) with polling, declarative schemas, network scanning, sniffing, and slave emulation for Native Shell.",
   "category": "library",
-  "platforms": ["macOS", "Windows", "Linux"],
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
   "source": "https://github.com/phk-mvn/nsh-modbus",
   "website": null,
-  "publishedAt": "2026-12-29T00:00:00Z"
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
 }

@@ -1,0 +1,19 @@
+{
+  "id": "nsh-rive",
+  "name": "nsh-rive",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-rive. Pure-Rust Rive (.riv v7) parser, timeline and state machine evaluator, tiny-skia renderer, and <Rive /> component for Native Shell in Rust and TSX with Trigger/Bool/Number inputs and fs.read capability enforcement.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-rive",
+  "website": null,
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T09:58:18.966Z"
+}
