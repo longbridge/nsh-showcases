@@ -1,0 +1,23 @@
+{
+  "id": "sip",
+  "name": "Sip",
+  "author": "joeseesun",
+  "description": "A calm native reader for articles, podcasts, videos and ebooks. Follow RSS feeds, read EPUB and PDF side by side with a translation, turn episodes into bilingual transcripts, and ask AI about the passage in front of you.",
+  "category": "media",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "iOS",
+    "Android"
+  ],
+  "website": "https://sip.qiaomu.ai/",
+  "source": "https://github.com/joeseesun/sip",
+  "publishedAt": "2026-12-30T04:11:16Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png"
+  ]
+}
