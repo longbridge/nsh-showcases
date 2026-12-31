@@ -1,0 +1,12 @@
+{
+  "id": "taprelay",
+  "name": "TapRelay",
+  "author": "AuroraZiling",
+  "description": "Control your phone or tablet from your computer’s keyboard and mouse over Bluetooth. Map shortcuts to media controls or custom keystrokes, set per-app bindings, and switch between devices without reaching for another keyboard. No companion app required.",
+  "category": "utility",
+  "platforms": ["Windows", "macOS"],
+  "website": "https://taprelay.ziling.moe/en/",
+  "source": "https://github.com/AuroraZiling/TapRelay",
+  "publishedAt": "2026-12-31T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}
