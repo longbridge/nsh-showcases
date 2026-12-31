@@ -1,0 +1,12 @@
+{
+  "id": "giligili",
+  "name": "GiliGili",
+  "author": "wenmou",
+  "description": "An open-source Bilibili client built with Rust. Watch videos with danmaku and side-by-side comments on a tablet, browse recommendations with a mini player on your phone, or explore the feed from your terminal using the keyboard.",
+  "category": "media",
+  "platforms": ["Android", "macOS", "Windows", "Linux", "Web"],
+  "website": "https://giligili.wenmou.top/",
+  "source": "https://github.com/mengdehong/GiliGili",
+  "publishedAt": "2026-12-31T14:02:10Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
