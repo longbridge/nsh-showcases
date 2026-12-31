@@ -1,0 +1,11 @@
+{
+  "id": "nsh-terminal-webview",
+  "name": "nsh-terminal-webview",
+  "author": "pierrejoye",
+  "description": "An nshm: install with nsh add github:pierrejoye/nsh-terminal-webview. A live web page inside a Native Shell terminal app, for Rust and TSX: drawn by the installed Chrome, Chromium, Edge or Brave, shown with kitty graphics, with mouse and keyboard input going to the page.",
+  "category": "component",
+  "platforms": ["macOS", "Linux"],
+  "source": "https://github.com/pierrejoye/nsh-terminal-webview",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
