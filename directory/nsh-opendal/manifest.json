@@ -9,7 +9,8 @@
     "Android",
     "macOS",
     "Windows",
-    "Linux"
+    "Linux",
+    "Web"
   ],
   "source": "https://github.com/native-shell/nsh-opendal",
   "website": null,
