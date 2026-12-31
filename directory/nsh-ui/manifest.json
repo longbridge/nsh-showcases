@@ -1,0 +1,18 @@
+{
+  "id": "nsh-ui",
+  "name": "nsh-ui",
+  "author": "native-shell",
+  "description": "An nshm: install with nsh add nsh-ui. NSH's official UI library: styled components on nsh/base's behavior, one Rust implementation for TSX and Rust apps. Every look is a design token, so one theme file restyles them all, and shadcn/ui themes work as theme files.",
+  "category": "component",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/native-shell/nsh-ui",
+  "website": "https://ui.nsh.dev",
+  "publishedAt": "2026-11-28T00:00:00Z",
+  "stars": 69,
+  "starsUpdatedAt": "2026-12-30T18:18:15.492Z"
+}
