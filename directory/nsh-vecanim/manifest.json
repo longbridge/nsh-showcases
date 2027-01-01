@@ -1,0 +1,17 @@
+{
+  "id": "nsh-vecanim",
+  "name": "nsh-vecanim",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-vecanim. Vector animation engine and <VecAnim /> component for Native Shell in Rust and TSX: plays VA01 binaries, Lottie JSON, animated SVG/SMIL, and rigged 2D puppets with nsh-lottie API parity and straight RGBA8 rendering.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-vecanim",
+  "website": null,
+  "publishedAt": "2026-12-29T00:00:00Z"
+}
