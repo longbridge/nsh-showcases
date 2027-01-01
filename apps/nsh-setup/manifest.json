@@ -1,0 +1,12 @@
+{
+  "id": "nsh-setup",
+  "name": "NSH Setup",
+  "author": "huacnlee",
+  "description": "Builds modern Windows installers from Inno Setup scripts. The wizard is drawn with Native Shell, follows light and dark mode and takes your own theme. The compiler runs on Windows, macOS and Linux.",
+  "category": "dev",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "website": "https://huacnlee.github.io/nsh-setup/",
+  "source": "https://github.com/huacnlee/nsh-setup",
+  "publishedAt": "2027-01-01T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
