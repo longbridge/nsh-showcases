@@ -1,0 +1,16 @@
+{
+  "id": "halo",
+  "name": "Halo",
+  "author": "evanlong-me",
+  "description": "A local-first macOS AI assistant built with Native Shell and Rust. Sees your screen in real time, talks offline with push-to-talk or live voice calls, and acts directly on your Mac with your own models, local memory, skills, and MCP tools.",
+  "category": "work",
+  "platforms": [
+    "macOS"
+  ],
+  "website": "https://halo.evanlong.me",
+  "source": "https://github.com/evanlong-me/halo",
+  "publishedAt": "2027-01-01T10:34:05Z",
+  "previews": [
+    "preview0.png"
+  ]
+}
